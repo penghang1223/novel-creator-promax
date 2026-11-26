@@ -171,9 +171,6 @@ tools/              运维与校验脚本
 tests/              标准库回归测试
 ```
 
-## 参考与致谢
-
-部分质量门禁、开篇评分、数据诊断和台账设计参考了 novel-engine（MIT）、oh-story-claudecode（MIT）、webnovel-writer（GPL-3.0）和 AI_NovelGenerator（AGPL-3.0）的公开设计；代码按本项目结构重写，未直接复制实现。
 
 ## 许可
 
