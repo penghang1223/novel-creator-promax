@@ -1,4 +1,4 @@
-# novel-creator-pro
+# novel-creator-promax
 
 中文网文创作、审计、记忆与多平台发布的 Claude Code 插件。
 
